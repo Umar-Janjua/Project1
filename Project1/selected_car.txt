@@ -1,0 +1,22 @@
+Mini Car
+Pickup Location: Islamabad
+Dropoff Location: Lahore
+Fare: Rs. 1410
+Driver: Amjad Khan
+
+
+User: l
+Mobile: 00000000000
+Arrival Time: 14 minutes
+Ride Status: Completed
+Driver Name: Amjad Khan
+Driver Car: WagonR
+Driver Phone: 03135101968
+Rating: 4/5
+Arrival Time: 14 minutes
+Arrival Time: 19 minutes
+Ride Status: Completed
+Driver Name: 
+Driver Car: Suzuki Alto
+Driver Phone: 03135101968
+Rating: 3/5
